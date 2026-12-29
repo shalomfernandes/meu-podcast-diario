@@ -15,13 +15,20 @@
     <itunes:category text="News"/>
 
     <item>
+      <title>Resumo 29/12</title>
+      <description>Edição Completa - Resumo diário de notícias.</description>
+      <enclosure url="https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261229.mp3" type="audio/mpeg" />
+      <guid isPermaLink="true">https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261229.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:36:03 -0300</pubDate>
+    </item>
+    
+    <item>
       <title>Resumo 28/12</title>
       <description>Edição Completa - Resumo diário de notícias.</description>
       <enclosure url="https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261228.mp3" type="audio/mpeg" />
       <guid isPermaLink="true">https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261228.mp3</guid>
       <pubDate>Mon, 28 Dec 2026 17:23:49 -0300</pubDate>
     </item>
-    
     <item>
       <title>Resumo 27/12</title>
       <description>Edição Completa - Resumo diário de notícias.</description>
@@ -77,13 +84,6 @@
       <enclosure url="https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261220.mp3" type="audio/mpeg" />
       <guid isPermaLink="true">https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261220.mp3</guid>
       <pubDate>Sun, 20 Dec 2026 12:28:25 -0300</pubDate>
-    </item>
-    <item>
-      <title>Resumo 19/12</title>
-      <description>Edição Completa - Resumo diário de notícias.</description>
-      <enclosure url="https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261219.mp3" type="audio/mpeg" />
-      <guid isPermaLink="true">https://shalomfernandes.github.io/meu-podcast-diario/podcast_20261219.mp3</guid>
-      <pubDate>Sat, 19 Dec 2026 12:14:07 -0300</pubDate>
     </item>
   </channel>
 </rss>
